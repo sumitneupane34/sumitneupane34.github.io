@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060d09">
+  <meta name="description" content="Personal portfolio of Sumit Neupane">
+  <title>Sumit Neupane — Portfolio</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=6">
+  <script src="./content.js?v=6" defer></script>
+  <script src="./script.js?v=6" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="ambient" aria-hidden="true"><div class="ambient-grid"></div><div class="neon neon-a"></div><div class="neon neon-b"></div><canvas id="matrixRain"></canvas></div>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Home">SN<span>_</span></a>
+      <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+      <button class="motion" id="motionToggle" type="button" aria-pressed="true"><span class="dot"></span><span id="motionLabel">Motion on</span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> PERSONAL PORTFOLIO</p>
+        <p class="hello">Hello, I'm</p>
+        <h1 id="heroName">Sumit Neupane<span>.</span></h1>
+        <p id="introduction" class="intro">Welcome to my personal space.</p>
+      </div>
+      <a class="scroll-cue" href="#projects"><span>EXPLORE MY WORK</span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+    </section>
+    <section id="projects" class="section wrap">
+      <div class="section-top reveal"><p class="eyebrow">01 / PROJECT INDEX</p><h2>Projects<span>.</span></h2><p class="section-note">An evolving collection of my work.</p></div>
+      <div id="projectIndex" class="project-index"></div>
+      <noscript><p>Enable JavaScript to view the project index.</p></noscript>
+    </section>
+    <section id="contact" class="section contact wrap">
+      <div class="section-top reveal"><p class="eyebrow">02 / CONTACT</p><h2>Let's connect<span>.</span></h2></div>
+      <div class="contact-links reveal" id="contactLinks"><a href="mailto:sumitneupane34@gmail.com">Email <span>↗</span></a></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span id="copyright">© Sumit Neupane</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
